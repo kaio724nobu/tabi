@@ -1,0 +1,223 @@
+body {
+    font-family: 'Noto Sans JP', sans-serif;
+    color: #333;
+    font-weight: 400;
+    line-height: 1.7;
+    background-color: #fdfdff; /* Slightly off-white background */
+    /* Travel icon pattern */
+    background-image: 
+        /* Airplane Icon */
+        url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill-opacity="0.2" fill="%23a0a0a0"><path d="M21.44,11.3,14.13,4,12.17,6,15.3,9.17,8.83,15.65,6,12.83,4,14.8,8.12,18.9,9.83,17.17,12.67,14.35l6.48-6.48L21.44,11.3Z"/></svg>'),
+        /* Car Icon */
+        url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill-opacity="0.2" fill="%23a0a0a0"><path d="M18.92 6.01C18.72 5.42 18.16 5 17.5 5h-11c-.66 0-1.21.42-1.42 1.01L3 12v8a1 1 0 0 0 1 1h1a1 1 0 0 0 1-1v-1h12v1a1 1 0 0 0 1 1h1a1 1 0 0 0 1-1v-8l-2.08-5.99zM6.5 16c-.83 0-1.5-.67-1.5-1.5S5.67 13 6.5 13s1.5.67 1.5 1.5S7.33 16 6.5 16zm11 0c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zM5 11l1.5-4.5h11L19 11H5z"/></svg>'),
+        /* Train Icon */
+        url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill-opacity="0.2" fill="%23a0a0a0"><path d="M20 15.5c-1.38 0-2.5 1.12-2.5 2.5s1.12 2.5 2.5 2.5 2.5-1.12 2.5-2.5-1.12-2.5-2.5-2.5zM4 15.5c-1.38 0-2.5 1.12-2.5 2.5s1.12 2.5 2.5 2.5 2.5-1.12 2.5-2.5-1.12-2.5-2.5-2.5zM12 2C8.69 2 6 4.69 6 8v5.5H4c-1.1 0-2 .9-2 2v1.5c0 .83.67 1.5 1.5 1.5h.5c.83 0 1.5-.67 1.5-1.5V17h12v1.5c0 .83.67 1.5 1.5 1.5h.5c.83 0 1.5-.67 1.5-1.5V15.5c0-1.1-.9-2-2-2h-2V8c0-3.31-2.69-6-6-6zm0 2c2.21 0 4 1.79 4 4v5H8V8c0-2.21 1.79-4 4-4z"/></svg>'),
+        /* Camera Icon */
+        url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill-opacity="0.2" fill="%23a0a0a0"><path d="M9.4 6.5L8 5H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2h-4l-1.4-1.5H9.4zm-2.4 8c0-2.76 2.24-5 5-5s5 2.24 5 5-2.24 5-5 5-5-2.24-5-5zm5-4c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z"/></svg>');
+    background-repeat: repeat;
+    background-size: 150px 150px; /* Adjust the size of the pattern */
+    background-position: 0 0, 75px 75px, 0 75px, 75px 0; /* Stagger the icons */
+}
+
+h1, h2, h5 {
+    font-family: 'Poppins', sans-serif;
+}
+
+h2 {
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+}
+
+.logo {
+    font-family: 'Kaisei Opti', serif;
+    font-size: 3.2rem;
+    font-weight: 700;
+    color: white;
+    display: inline-block;
+    margin-bottom: 1rem;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.2); /* Add text shadow */
+}
+
+.logo .bi-send {
+    font-size: 2.8rem;
+    margin-right: 10px;
+    vertical-align: middle;
+    transform: rotate(-15deg);
+    transition: transform 0.5s ease-in-out;
+}
+
+.logo:hover .bi-send {
+    transform: rotate(0deg) scale(1.1);
+}
+
+
+header {
+    background: linear-gradient(135deg, #6dd5ed, #2193b0); /* Changed gradient angle */
+    color: white;
+    padding: 6rem 0;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Adding some decorative shapes to the header */
+header::before {
+    content: '';
+    position: absolute;
+    bottom: -50px;
+    left: -50px;
+    width: 200px;
+    height: 200px;
+    background: rgba(255,255,255,0.1);
+    border-radius: 50%;
+}
+
+header::after {
+    content: '';
+    position: absolute;
+    top: -100px;
+    right: -100px;
+    width: 300px;
+    height: 300px;
+    background: rgba(255,255,255,0.15);
+    border-radius: 50%;
+}
+
+
+.lead {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 300;
+    font-size: 1.35rem;
+    margin-bottom: 2rem;
+}
+
+section {
+    padding: 5rem 0;
+    position: relative;
+}
+
+.card-img-container {
+    width: 100%;
+    padding-top: 100%;
+    position: relative;
+    overflow: hidden;
+    background-color: #f0f0f0;
+}
+
+.card-img-top {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.card:hover .card-img-top {
+    transform: scale(1.05);
+}
+
+.card {
+    border: none;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    border-radius: 0.75rem;
+    animation: fadeIn 1s ease-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(33,147,176,0.2); /* Enhanced shadow on hover */
+}
+
+.card[data-bs-toggle="modal"] {
+    cursor: pointer;
+}
+
+.btn-primary {
+    background-image: linear-gradient(to right, #2193b0 0%, #6dd5ed 51%, #2193b0 100%);
+    background-size: 200% auto;
+    border: none;
+    color: white;
+    padding: 0.8rem 2.5rem;
+    border-radius: 50px;
+    font-weight: bold;
+    transition: 0.5s;
+    box-shadow: 0 4px 15px 0 rgba(33,147,176, 0.5);
+}
+
+.btn-primary:hover {
+    background-position: right center; /* change the direction of the change here */
+    color: #fff;
+    text-decoration: none;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px 0 rgba(33,147,176, 0.4);
+}
+
+
+.btn-light {
+    background-color: #ffffff;
+    color: #2193b0;
+    border: 2px solid #2193b0;
+    padding: 0.8rem 2.5rem;
+    border-radius: 50px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.btn-light:hover {
+    background-color: #2193b0;
+    color: #ffffff;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.card-header {
+    border-radius: 0.75rem 0.75rem 0 0 !important;
+    background: linear-gradient(135deg, #2193b0, #3ca5c0);
+}
+
+.pricing-card-title small {
+    font-size: 65%;
+}
+
+.list-unstyled li {
+    margin-bottom: 0.5rem;
+}
+
+.list-unstyled .bi-check-circle-fill {
+    margin-right: 0.5rem;
+    color: #28a745;
+}
+
+.list-unstyled .bi-x-circle-fill {
+    margin-right: 0.5rem;
+    color: #dc3545;
+}
+
+footer {
+    background-color: #f8f9fa;
+    padding: 3rem 0;
+    border-top: 1px solid #e9ecef;
+}
+
+footer a {
+    color: #2193b0;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
