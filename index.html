@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>旅プランナー - あなただけの旅行計画を</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kaisei+Opti:wght@700&family=Noto+Sans+JP:wght@400;700&family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#home"><i class="bi bi-send"></i> 旅プランナー</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">旅プランナーとは？</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#pricing">料金プラン</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#plans">プラン作成例</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">お問い合わせ</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ヘッダー -->
+    <header class="text-center py-5">
+        <div class="container">
+            <div class="logo mb-3"><i class="bi bi-send"></i> 旅プランナー</div>
+            <p class="lead">あなただけのオリジナル旅行計画、お作りします。</p>
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLSf7c1hQniifMZm1upcLtHYRcuKaA5WrCsC7j9419bJsNu1l3Q/viewform?usp=header" class="btn btn-light btn-lg mt-4" target="_blank">今すぐ無料相談する！</a>
+        </div>
+    </header>
+
+    <!-- サービスの概要 -->
+    <section class="py-5">
+        <div class="container text-center">
+            <h2>旅プランナーとは？</h2>
+            <p class="mb-4">「旅プランナー」は、お客様一人ひとりのご要望に合わせたオーダーメイドの旅行計画を提案するサービスです。<br>忙しくて計画を立てる時間がない方、どこに行けばいいか迷っている方、特別な旅行にしたい方のために、<br>経験豊富なプランナーが最適な旅のルート、宿泊施設、アクティビティなどをトータルでコーディネートします。</p>
+            <div class="row justify-content-center">
+                <div class="col-md-4 mb-3">
+                    <div class="card h-100 shadow-sm p-3">
+                        <div class="card-body">
+                            <h5 class="card-title">時間節約</h5>
+                            <p class="card-text">面倒な情報収集や予約手続きはすべてお任せ。あなたの貴重な時間を有効活用できます。</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <div class="card h-100 shadow-sm p-3">
+                        <div class="card-body">
+                            <h5 class="card-title">最適な提案</h5>
+                            <p class="card-text">あなたの好みや予算、旅行の目的に合わせて、プロが最適なプランを提案します。</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <div class="card h-100 shadow-sm p-3">
+                        <div class="card-body">
+                            <h5 class="card-title">安心サポート</h5>
+                            <p class="card-text">旅行中のトラブルや疑問にも対応。出発前から帰国まで、安心して旅を楽しめます。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 価格表 -->
+    <section class="py-5 bg-light">
+        <div class="container text-center">
+            <h2>料金プラン</h2>
+            <p class="mb-5">お客様のニーズに合わせて、2つの基本プランをご用意しています。</p>
+            <div class="row justify-content-center">
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-header bg-primary text-white py-3">
+                            <h4 class="my-0 fw-normal">ライトプラン</h4>
+                        </div>
+                        <div class="card-body">
+                            <h1 class="card-title pricing-card-title">1,500<small class="text-muted fw-light">円</small></h1>
+                            <ul class="list-unstyled mt-3 mb-4 text-start">
+                                <li><i class="bi bi-check-circle-fill text-success"></i> 基本料金：¥1,500</li>
+                                <li><i class="bi bi-check-circle-fill text-success"></i> 基本的な旅行ルート提案</li>
+                                <li><i class="bi bi-check-circle-fill text-success"></i> 宿泊施設候補の選定（3件）</li>
+                                <li><i class="bi bi-check-circle-fill text-success"></i> 交通手段の提案</li>
+                                <li><i class="bi bi-check-circle-fill text-success"></i> 相談無制限</li>
+                                <li><i class="bi bi-x-circle-fill text-danger"></i> 予約代行なし</li>
+                            </ul>
+                            <a href="https://docs.google.com/forms/d/e/1FAIpQLSf7c1hQniifMZm1upcLtHYRcuKaA5WrCsC7j9419bJsNu1l3Q/viewform?usp=header" class="w-100 btn btn-lg btn-primary" target="_blank">このプランで相談</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-header bg-primary text-white py-3">
+                            <h4 class="my-0 fw-normal">プレミアムプラン</h4>
+                        </div>
+                        <div class="card-body">
+                            <h1 class="card-title pricing-card-title">5,000<small class="text-muted fw-light">円</small></h1>
+                            <ul class="list-unstyled mt-3 mb-4 text-start">
+                                <li><i class="bi bi-check-circle-fill text-success"></i> 基本料金：¥5,000</li>
+                                <li><i class="bi bi-check-circle-fill text-success"></i> 詳細な旅行ルート提案</li>
+                                <li><i class="bi bi-check-circle-fill text-success"></i> 宿泊施設候補の選定（5件）・予約</li>
+                                <li><i class="bi bi-check-circle-fill text-success"></i> 交通手段の手配・予約</li>
+                                <li><i class="bi bi-check-circle-fill text-success"></i> 相談無制限</li>
+                                <li><i class="bi bi-check-circle-fill text-success"></i> 予約代行</li>
+                            </ul>
+                            <a href="https://docs.google.com/forms/d/e/1FAIpQLSf7c1hQniifMZm1upcLtHYRcuKaA5WrCsC7j9419bJsNu1l3Q/viewform?usp=header" class="w-100 btn btn-lg btn-primary" target="_blank">このプランで相談</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3つの旅行計画プラン例 -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5">プラン作成例</h2>
+            <div class="row">
+                <!-- プラン1: 箱根 -->
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-sm" data-bs-toggle="modal" data-bs-target="#plan1Modal">
+                        <div class="card-img-container">
+                            <img src="images/travel-hakone.jpeg" class="card-img-top" alt="箱根温泉のイメージ">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">週末リフレッシュ！箱根温泉2日間の旅</h5>
+                            <p class="card-text">都心からすぐの箱根で、温泉と自然を満喫。心癒されるプランです。</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- プラン2: 沖縄 -->
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-sm" data-bs-toggle="modal" data-bs-target="#plan2Modal">
+                        <div class="card-img-container">
+                            <img src="images/travel-okinawa.jpeg" class="card-img-top" alt="沖縄の海のイメージ">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">家族で満喫！夏の沖縄アクティビティプラン</h5>
+                            <p class="card-text">美ら海水族館やシュノーケリングなど、家族で楽しめる3泊4日プラン。</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- プラン3: 金沢 -->
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 shadow-sm" data-bs-toggle="modal" data-bs-target="#plan3Modal">
+                        <div class="card-img-container">
+                            <img src="images/travel-kanazawa.jpeg" class="card-img-top" alt="金沢の街並みのイメージ">
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title">歴史と美食の街、金沢を巡る3日間の旅</h5>
+                            <p class="card-text">兼六園やひがし茶屋街の散策、近江町市場での食べ歩きなど、金沢の魅力を味わうプラン。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 申し込みボタン -->
+    <section class="py-5 text-center">
+        <div class="container">
+            <h2>プラン作成を依頼する</h2>
+            <p>まずは無料相談から。お気軽にお問い合わせください。</p>
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLSf7c1hQniifMZm1upcLtHYRcuKaA5WrCsC7j9419bJsNu1l3Q/viewform?usp=header" class="btn btn-primary btn-lg" target="_blank">Googleフォームで相談する</a>
+        </div>
+    </section>
+
+    <!-- フッター -->
+    <footer id="footer" class="text-center py-4 bg-light">
+        <div class="container">
+            <a href="YOUR_X_PROFILE_URL" target="_blank">Xで情報発信中</a>
+            <p class="mt-2">&copy; 2025 旅プランナー</p>
+        </div>
+    </footer>
+
+    <!-- プラン詳細モーダル -->
+    <!-- プラン1 モーダル -->
+    <div class="modal fade" id="plan1Modal" tabindex="-1" aria-labelledby="plan1ModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="plan1ModalLabel">週末リフレッシュ！箱根温泉2日間の旅</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="images/travel-hakone.jpeg" class="img-fluid mb-3" alt="箱根温泉のイメージ">
+                    <p><strong>日程:</strong> 1泊2日</p>
+                    <p><strong>モデルスケジュール:</strong></p>
+                    <ul>
+                        <li><strong>1日目:</strong> 新宿からロマンスカーで箱根へ → 彫刻の森美術館でアート鑑賞 → 強羅温泉の旅館にチェックイン、温泉でリラックス</li>
+                        <li><strong>2日目:</strong> 箱根ロープウェイで大涌谷へ → 芦ノ湖で海賊船に乗船 → 箱根神社を参拝 → お土産探し → 帰路へ</li>
+                    </ul>
+                    <p><strong>こんな方におすすめ:</strong></p>
+                    <p>日々の疲れを癒やしたい方、気軽に自然やアートに触れたい方におすすめのプランです。</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">閉じる</button>
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSf7c1hQniifMZm1upcLtHYRcuKaA5WrCsC7j9419bJsNu1l3Q/viewform?usp=header" class="btn btn-primary" target="_blank">このプランについて相談する</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- プラン2 モーダル -->
+    <div class="modal fade" id="plan2Modal" tabindex="-1" aria-labelledby="plan2ModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="plan2ModalLabel">家族で満喫！夏の沖縄アクティビティプラン</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="images/travel-okinawa.jpeg" class="img-fluid mb-3" alt="沖縄の海のイメージ">
+                    <p><strong>日程:</strong> 3泊4日</p>
+                    <p><strong>モデルスケジュール:</strong></p>
+                    <ul>
+                        <li><strong>1日目:</strong> 那覇空港到着 → レンタカーでホテルへ → 国際通りで夕食</li>
+                        <li><strong>2日目:</strong> 美ら海水族館 → 古宇利島で絶景を堪能</li>
+                        <li><strong>3日目:</strong> 青の洞窟でシュノーケリング体験 → 琉球村で文化体験</li>
+                        <li><strong>4日目:</strong> 首里城公園を散策 → 空港でお土産購入 → 帰路へ</li>
+                    </ul>
+                    <p><strong>こんな方におすすめ:</strong></p>
+                    <p>小さなお子様から大人まで、家族みんなで沖縄の自然と文化を満喫したいファミリーに最適です。</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">閉じる</button>
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSf7c1hQniifMZm1upcLtHYRcuKaA5WrCsC7j9419bJsNu1l3Q/viewform?usp=header" class="btn btn-primary" target="_blank">このプランについて相談する</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- プラン3 モーダル -->
+    <div class="modal fade" id="plan3Modal" tabindex="-1" aria-labelledby="plan3ModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="plan3ModalLabel">歴史と美食の街、金沢を巡る3日間の旅</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="images/travel-kanazawa.jpeg" class="img-fluid mb-3" alt="金沢の街並みのイメージ">
+                    <p><strong>日程:</strong> 2泊3日</p>
+                    <p><strong>モデルスケジュール:</strong></p>
+                    <ul>
+                        <li><strong>1日目:</strong> 金沢駅到着 → 近江町市場で海鮮丼の昼食 → ひがし茶屋街を散策</li>
+                        <li><strong>2日目:</strong> 兼六園を散策 → 21世紀美術館で現代アートを鑑賞 → 武家屋敷跡を散策</li>
+                        <li><strong>3日目:</strong> にし茶屋街を散策 → お土産探し → 帰路へ</li>
+                    </ul>
+                    <p><strong>こんな方におすすめ:</strong></p>
+                    <p>歴史的な街並みや、美味しいものが好きな方へ。金沢の魅力を余すところなく楽しめます。</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">閉じる</button>
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSf7c1hQniifMZm1upcLtHYRcuKaA5WrCsC7j9419bJsNu1l3Q/viewform?usp=header" class="btn btn-primary" target="_blank">このプランについて相談する</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
